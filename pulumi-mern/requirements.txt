@@ -1,0 +1,2 @@
+pulumi>=3.47.2,<4.0.0
+pulumi-docker>=4.0.0

@@ -1,0 +1,6 @@
+name: docker4
+description: A Pulumi program to deploy a MERN stack on local Docker
+runtime:
+    name: python
+    options:
+        virtualenv: venv
