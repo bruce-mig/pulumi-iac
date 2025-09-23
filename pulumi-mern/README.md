@@ -1,7 +1,7 @@
 # Docker MERN App Example
 This is an example of a MERN stack deployed locally through Docker. 
 
-![arch diagram](/architecture.png)
+![arch diagram](architecture.png)
 
 ## Instructions
 - Run Docker daemon
